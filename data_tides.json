@@ -2,14 +2,6 @@
   "december 2026": [
     [
       {
-        "dag": "wo. woensdag 30 dec december",
-        "tijden": [
-          "05:48 (hoogwater)",
-          "12:22 (laagwater)",
-          "18:26 (hoogwater)"
-        ]
-      },
-      {
         "dag": "do. donderdag 31 dec december",
         "tijden": [
           "00:41 (laagwater)",
@@ -87,6 +79,15 @@
           "08:15 (laagwater)",
           "14:10 (hoogwater)",
           "20:18 (laagwater)"
+        ]
+      },
+      {
+        "dag": "za. zaterdag 9 jan januari",
+        "tijden": [
+          "02:25 (hoogwater)",
+          "08:42 (laagwater)",
+          "14:39 (hoogwater)",
+          "20:42 (laagwater)"
         ]
       }
     ]
